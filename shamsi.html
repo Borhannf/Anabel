@@ -1,28 +1,246 @@
+
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fa" dir="rtl">
 <head>
     <link rel="stylesheet" href="shamsi.css">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-    <body dir="rtl" bgcolor="#01579B">
-    <B>
-<font color="white" size="9">1X</font>
-    <font color="#4FC3F7" size="9">BET</font>
-    </B>
-    <div class="blue-bar"></div>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BET PRO</title>
 
 <style>
-.blue-bar {
-    width: 100%;
-    height: 50px;
-    background-color: #0277BD;
-    border-radius: 10px;
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
+
+body{
+    background:#0d2430;
+    font-family:tahoma,sans-serif;
+    color:white;
+}
+
+/* HEADER */
+
+.header{
+    background:#146b86;
+    padding:15px;
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+}
+
+.logo{
+    font-size:34px;
+    font-weight:900;
+    font-style:italic;
+}
+
+.bet{
+    color:white;
+}
+
+.pro{
+    color:#4fe8ff;
+}
+
+/* MENU */
+
+
+.menu{
+    margin:12px;
+    background:#4fcfef;
+    border-radius:12px;
+    height:50px;
+
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+
+    color:white;
+    font-weight:bold;
+}
+
+/* BANNER */
+
+.banner{
+    margin:12px;
+    height:140px;
+    border-radius:12px;
+
+    background:linear-gradient(
+        135deg,
+        #1d6f8a,
+        #4fcfef
+    );
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:26px;
+    font-weight:bold;
+}
+
+/* SECTION */
+
+.section-title{
+    padding:0 15px;
+    margin-top:10px;
+    margin-bottom:10px;
+
+    font-size:18px;
+    font-weight:bold;
+}
+
+/* MATCH CARD */
+
+.match{
+    background:#173847;
+    margin:10px 12px;
+    border-radius:12px;
+    padding:15px;
+}
+
+.teams{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:15px;
+}
+
+.team{
+    font-size:15px;
+}
+
+.odds{
+    display:flex;
+    gap:10px;
+}
+
+.odd{
+    flex:1;
+    background:#4fcfef;
+    color:#000;
+    text-align:center;
+    padding:10px;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+/* FOOTER */
+
+.footer{
+    position:fixed;
+    bottom:0;
+    left:0;
+    right:0;
+
+    height:60px;
+    background:#146b86;
+
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+}
+
+.footer div{
+    font-size:14px;
+}
+
 </style>
+</head>
 
+<body>
 
+<header class="header">
+    <div class="logo">
+        <span class="bet">BET</span>
+        <span class="pro">PRO</span>
+    </div>
+</header>
+
+<div class="menu">
+    <span onmouseover="mama()">ورزش ها</span>
+    <div class="bahman" ></div>
+    <span onmouseover="mama()">زنده</span>
+    <div class="bahman" ></div>
+    <span onmouseover="mama()">کازینو</span>
+    <div class="bahman" ></div>
+</div>
+
+<div class="banner">
+    BET PRO
+</div>
+
+<div class="section-title">
+🔥 مسابقات برتر
+</div>
+
+<div class="match">
+
+    <div class="teams">
+        <div class="team">رئال مادرید</div>
+        <div class="team">بارسلونا</div>
+    </div>
+
+    <div class="odds">
+        <div class="odd">2.10</div>
+        <div class="odd">3.40</div>
+        <div class="odd">1.80</div>
+    </div>
+
+</div>
+
+<div class="match">
+
+    <div class="teams">
+        <div class="team">منچستر سیتی</div>
+        <div class="team">لیورپول</div>
+    </div>
+
+    <div class="odds">
+        <div class="odd">2.25</div>
+        <div class="odd">3.00</div>
+        <div class="odd">1.95</div>
+    </div>
+
+</div>
+
+<div class="match">
+
+    <div class="teams">
+        <div class="team">اینتر</div>
+        <div class="team">میلان</div>
+    </div>
+
+    <div class="odds">
+        <div class="odd" onclick="a()">2.50</div>
+        <div class="odd">3.20</div>
+        <div class="odd">2.10</div>
+    </div>
+
+</div>
+
+<div class="footer">
+    <div>🏠 خانه</div>
+    <div>🎯 شرط ها</div>
+    <div>👤 حساب</div>
+</div>
+
+<script>
+    let n = document.querySelectorAll(".odds");
+     function a (){
+        console.log("kos nanash");
+    }
+
+    function mama(){
+        document.querySelector(".bahman").style.display="block";
+    }
+
+</script>
 
 </body>
 </html>
